@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>ZODIVC – Horoskope</title>
+<!-- Google Fonts (как у тебя) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Cinzel:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<!-- HEADER -->
+<header class="header header--static">
+<div class="container header__inner">
+<a class="logo" href="index.html">ZODIVC</a>
+<nav class="nav">
+<a class="nav__link" href="index.html">Start</a>
+<a class="nav__link" href="index Kopie.html">Über mich</a>
+<a class="nav__link is-active" href="horoskope.html">Horoskope</a>
+<a class="nav__link" href="index - Kopie.html">Kontakte</a>
+</nav>
+</div>
+</header>
+<!-- MAIN -->
+<main>
+<section class="section section--horoskope">
+	<svg class="zodiac-wheel" viewBox="0 0 500 500" aria-hidden="true">
+  <circle cx="250" cy="250" r="230" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+
+  <g class="zodiac-symbols">
+    <text x="250" y="40">♈</text>
+    <text x="365" y="85">♉</text>
+    <text x="430" y="210">♊</text>
+    <text x="365" y="350">♋</text>
+    <text x="250" y="455">♌</text>
+    <text x="135" y="350">♍</text>
+    <text x="70"  y="250">♎</text>
+    <text x="135" y="135">♏</text>
+    <text x="250" y="90">♐</text>
+    <text x="365" y="135">♑</text>
+    <text x="430" y="250">♒</text>
+    <text x="135" y="455">♓</text>
+  </g>
+</svg>
+<div class="container">
+<div class="section__top">
+<h2 class="section__title">HOROSKOPE</h2>
+<p class="section__desc">
+
+
+            Wähle dein Sternzeichen – unten findest Du alle 12 Zeichen als Icons.
+</p>
+</div>
+<!-- PREDICTION BOX -->
+<div class="prediction" id="predictionBox" aria-live="polite" role="status">
+  <h3 id="predictionTitle">Dein Tages-Impuls</h3>
+  <p id="predictionText">Klicke unten auf ein Sternzeichen – dann erscheint hier dein Impuls ✨</p>
+</div>
+
+<!-- ZODIAC GRID (3 columns) -->
+<div class="zodiac-grid" id="zodiacGrid">
+
+  <button type="button"
+        class="zodiac-card"
+        aria-pressed="false"
+        data-sign="Widder"
+        data-text="Zeit für Veränderung">
+  
+  <span class="zodiac-icon">
+    <img class="constellation-img"
+         src="images/constellations/aries.svg"
+         alt="Widder">
+    <span class="zodiac-glyph">♈</span>
+  </span>
+
+  <span class="zodiac-name">WIDDER</span>
+</button>
+
+  <button type="button"
+        class="zodiac-card"
+        aria-pressed="false"
+        data-sign="Stier"
+        data-text="Antwort kommt bald">
+
+  <span class="zodiac-icon">
+    <img class="constellation-img"
+         src="images/constellations/taurus.svg"
+         alt="Stier">
+    <span class="zodiac-glyph">♉</span>
+  </span>
+
+  <span class="zodiac-name">STIER</span>
+</button>
+
+   <button type="button" class="zodiac-card"
+          aria-pressed="false"
+          data-sign="Zwillinge"
+          data-text="Folge dem Gefühl">
+    <span class="zodiac-icon">
+      <img class="constellation-img" src="images/constellations/gemini.svg" alt="Zwillinge">
+      <span class="zodiac-glyph">♊</span>
+    </span>
+    <span class="zodiac-name">ZWILLINGE</span>
+  </button>
+
+  <button type="button" class="zodiac-card"
+          aria-pressed="false"
+          data-sign="Krebs"
+          data-text="Du wirst überrascht">
+    <span class="zodiac-icon">
+      <img class="constellation-img" src="images/constellations/cancer.svg" alt="Krebs">
+      <span class="zodiac-glyph">♋</span>
+    </span>
+    <span class="zodiac-name">KREBS</span>
+  </button>
+
+  <button type="button" class="zodiac-card"
+          aria-pressed="false"
+          data-sign="Löwe"
+          data-text="Mut wird belohnt">
+    <span class="zodiac-icon">
+      <img class="constellation-img" src="images/constellations/leo.svg" alt="Löwe">
+      <span class="zodiac-glyph">♌</span>
+    </span>
+    <span class="zodiac-name">LÖWE</span>
+  </button>
+
+  <button type="button" class="zodiac-card"
+          aria-pressed="false"
+          data-sign="Jungfrau"
+          data-text="Vertrau deiner Intuition">
+    <span class="zodiac-icon">
+      <img class="constellation-img" src="images/constellations/virgo.svg" alt="Jungfrau">
+      <span class="zodiac-glyph">♍</span>
+    </span>
+    <span class="zodiac-name">JUNGFRAU</span>
+  </button>
+
+  <button type="button" class="zodiac-card"
+          aria-pressed="false"
+          data-sign="Waage"
+          data-text="Nichts ist zufällig">
+    <span class="zodiac-icon">
+      <img class="constellation-img" src="images/constellations/libra.svg" alt="Waage">
+      <span class="zodiac-glyph">♎</span>
+    </span>
+    <span class="zodiac-name">WAAGE</span>
+  </button>
+
+  <button type="button" class="zodiac-card"
+          aria-pressed="false"
+          data-sign="Skorpion"
+          data-text="Alles läuft gut">
+    <span class="zodiac-icon">
+      <img class="constellation-img" src="images/constellations/scorpio.svg" alt="Skorpion">
+      <span class="zodiac-glyph">♏</span>
+    </span>
+    <span class="zodiac-name">SKORPION</span>
+  </button>
+
+   <button type="button" class="zodiac-card"
+          aria-pressed="false"
+          data-sign="Schütze"
+          data-text="Vertrau deinem Gefühl">
+    <span class="zodiac-icon">
+      <img class="constellation-img" src="images/constellations/sagittarius.svg" alt="Schütze">
+      <span class="zodiac-glyph">♐</span>
+    </span>
+    <span class="zodiac-name">SCHÜTZE</span>
+  </button>
+
+   <button type="button" class="zodiac-card"
+          aria-pressed="false"
+          data-sign="Steinbock"
+          data-text="Heute ist dein Tag">
+    <span class="zodiac-icon">
+      <img class="constellation-img" src="images/constellations/capricorn.svg" alt="Steinbock">
+      <span class="zodiac-glyph">♑</span>
+    </span>
+    <span class="zodiac-name">STEINBOCK</span>
+  </button>
+
+  <button type="button" class="zodiac-card"
+          aria-pressed="false"
+          data-sign="Wassermann"
+          data-text="Jemand denkt an dich">
+    <span class="zodiac-icon">
+      <img class="constellation-img" src="images/constellations/aquarius.svg" alt="Wassermann">
+      <span class="zodiac-glyph">♒</span>
+    </span>
+    <span class="zodiac-name">WASSERMANN</span>
+  </button>
+
+  <button type="button" class="zodiac-card"
+          aria-pressed="false"
+          data-sign="Fische"
+          data-text="Liebe taucht auf">
+    <span class="zodiac-icon">
+      <img class="constellation-img" src="images/constellations/pisces.svg" alt="Fische">
+      <span class="zodiac-glyph">♓</span>
+    </span>
+    <span class="zodiac-name">FISCHE</span>
+  </button>
+
+</div>
+</div>
+</section>
+</main>
+<!-- FOOTER -->
+<footer class="footer">
+<div class="container footer__inner">
+<small>© ZODIVC</small>
+</div>
+</footer>
+	<script>
+  const box = document.getElementById("predictionBox");
+  const title = document.getElementById("predictionTitle");
+  const text = document.getElementById("predictionText");
+  const cards = document.querySelectorAll(".zodiac-card");
+
+  cards.forEach(btn => {
+    btn.addEventListener("click", () => {
+      cards.forEach(b => b.classList.remove("is-active"));
+      btn.classList.add("is-active");
+
+      title.textContent = btn.dataset.sign + " – dein Impuls";
+      text.textContent = btn.dataset.text;
+
+      box.classList.remove("is-show");
+      void box.offsetWidth;
+      box.classList.add("is-show");
+
+      box.scrollIntoView({ behavior: "smooth", block: "center" });
+    });
+  });
+</script>
+
+</body>
+</html>
+ 
